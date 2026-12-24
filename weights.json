@@ -1,59 +1,59 @@
 {
  "day": {
-  "n": 2439,
+  "n": 2479,
   "min": 200,
   "active": true,
   "acc": {
-   "news": 0.549,
-   "rsi": 0.528,
-   "mom": 0.468,
-   "trend": 0.478,
-   "flow": 0.503
+   "news": 0.55,
+   "rsi": 0.539,
+   "mom": 0.47,
+   "trend": 0.479,
+   "flow": 0.501
   },
   "weights": {
-   "news": 0.45,
-   "rsi": 0.276,
+   "news": 0.44,
+   "rsi": 0.291,
    "mom": 0.117,
-   "trend": 0.067,
-   "flow": 0.089
+   "trend": 0.066,
+   "flow": 0.085
   }
  },
  "week": {
-  "n": 2167,
+  "n": 2207,
   "min": 200,
   "active": true,
   "acc": {
-   "news": 0.449,
-   "rsi": 0.546,
-   "mom": 0.475,
-   "trend": 0.475,
-   "flow": 0.432
+   "news": 0.456,
+   "rsi": 0.552,
+   "mom": 0.466,
+   "trend": 0.472,
+   "flow": 0.431
   },
   "weights": {
-   "news": 0.156,
-   "rsi": 0.372,
-   "mom": 0.239,
-   "trend": 0.191,
-   "flow": 0.041
+   "news": 0.179,
+   "rsi": 0.388,
+   "mom": 0.21,
+   "trend": 0.184,
+   "flow": 0.04
   }
  },
  "month": {
-  "n": 1084,
+  "n": 1124,
   "min": 200,
   "active": true,
   "acc": {
-   "news": 0.414,
+   "news": 0.426,
    "rsi": 0.593,
-   "mom": 0.419,
-   "trend": 0.404,
-   "flow": 0.475
+   "mom": 0.417,
+   "trend": 0.413,
+   "flow": 0.469
   },
   "weights": {
    "news": 0.093,
-   "rsi": 0.398,
-   "mom": 0.185,
-   "trend": 0.247,
-   "flow": 0.077
+   "rsi": 0.4,
+   "mom": 0.187,
+   "trend": 0.249,
+   "flow": 0.072
   }
  }
 }
